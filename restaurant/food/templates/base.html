@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Little Lemon</title>
+    <style>
+        body {
+            background: #edefee;
+            margin: 5%;
+            font-family: Georgia, serif;
+        }
+
+        header {
+            text-align: center;
+            color: #495e57;
+            padding: 25px;
+            letter-spacing: 5px;
+        }
+
+        nav {
+            background: #333;
+            padding: 15px;
+            border-radius: 15px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        section {
+            background: #f5e8d5;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍋 LITTLE LEMON</h1>
+</header>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/menu/">Menu</a>
+    <a href="/administration/">Administration</a>
+    <a href="/contact/">Contact Us</a>
+</nav>
+
+{% block content %}
+{% endblock %}

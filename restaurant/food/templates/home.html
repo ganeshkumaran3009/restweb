@@ -1,0 +1,84 @@
+{% extends 'restaurant/base.html' %}
+{% block content %}
+
+<style>
+.banner {
+    background: linear-gradient(#0005, #0005),
+    url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+    margin-top: 25px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.cards section {
+    flex: 1;
+    min-width: 0;
+}
+
+.cards img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+@media(max-width: 700px) {
+    .cards {
+        flex-direction: column;
+    }
+}
+</style>
+
+<div class="banner">
+    <h1>30% Off This Weekend</h1>
+    <p>Enjoy delicious meals with your family
+       and friends at Little Lemon Restaurant.
+       Fresh food and amazing flavours await you!</p>
+</div>
+
+<div class="cards">
+
+    <section>
+        <h2>Our New Menu</h2>
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+        <p>Discover our delicious dishes prepared
+           using fresh ingredients and traditional
+           recipes.</p>
+        <a href="/menu/">See our new menu</a>
+    </section>
+
+    <section>
+        <h2>Book a table</h2>
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd">
+        <p>Enjoy a wonderful dining experience
+           with your family and friends at
+           Little Lemon.</p>
+        <a href="/contact/">Book your table now</a>
+    </section>
+
+    <section>
+        <h2>Opening Hours</h2>
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba">
+        <p>Visit our restaurant during the
+           following opening hours.</p>
+
+        <p>Mon - Fri: 2pm - 10pm</p>
+        <p>Sat: 2pm - 11pm</p>
+        <p>Sun: 2pm - 9pm</p>
+    </section>
+
+</div>
+
+<footer style="text-align:right; margin-top:30px;">
+    <hr>
+    Copyright Little Lemon
+</footer>
+
+{% endblock %}
